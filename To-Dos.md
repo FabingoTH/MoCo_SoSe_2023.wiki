@@ -1,0 +1,5 @@
+Kollision
+
+Geschwindigkeit
+
+simulierte PhysX
