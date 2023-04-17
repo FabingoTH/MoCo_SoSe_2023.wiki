@@ -8,5 +8,4 @@ Ziel des Spieles soll es sein, ein möglichst simples Konzept zu entwickeln, das
 <img width="932" alt="Level 1" src="https://user-images.githubusercontent.com/92312207/231562123-f5163b93-c842-4c87-9884-4f70147c5c60.png">
 --
 <img width="932" alt="Level" src="https://user-images.githubusercontent.com/91873831/232484680-7866be31-1cb6-4202-9b22-deb793a4b368.png">
-<img width="932" alt="Start" src="https://user-images.githubusercontent.com/91873831/232484674-b87ae731-a45c-48d8-b044-9e15ac4df028.png">
-
+<img width="932" alt="Start" src="https://user-images.githubusercontent.com/91873831/232485980-ce4a1239-83c2-4f0c-9481-7cd7e6dea9e2.png">
